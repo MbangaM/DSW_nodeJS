@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Pokédex Explorer</h1>
+      <p>Search your favorite Pokémon and explore their powers!</p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="pokemonInput"
+          placeholder="Enter Pokémon name or ID"
+        />
+        <button id="searchBtn">Search</button>
+        <button id="randomBtn">Random</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="messageBox" class="message-box"></section>
+
+    <section id="pokemonCardSection" class="pokemon-section hidden">
+      <div class="pokemon-card" id="pokemonCard">
+        <div class="pokemon-image-box">
+          <img id="pokemonImage" src="" alt="Pokemon Image" />
+        </div>
+
+        <div class="pokemon-info">
+          <h2 id="pokemonName">Pokémon Name</h2>
+          <p><strong>ID:</strong> <span id="pokemonId"></span></p>
+          <p><strong>Type:</strong> <span id="pokemonType"></span></p>
+          <p><strong>Height:</strong> <span id="pokemonHeight"></span></p>
+          <p><strong>Weight:</strong> <span id="pokemonWeight"></span></p>
+          <p><strong>Abilities:</strong> <span id="pokemonAbilities"></span></p>
+
+          <div class="stats-box">
+            <h3>Base Stats</h3>
+            <div id="pokemonStats"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="list-section">
+      <h2>Featured Pokémon</h2>
+      <div id="pokemonGrid" class="pokemon-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

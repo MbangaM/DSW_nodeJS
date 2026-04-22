@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #fff;
+  min-height: 100vh;
+}
+
+.hero {
+  position: relative;
+  background: url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  min-height: 45vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: #ffcb05;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #e2e8f0;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-box input {
+  padding: 14px;
+  width: 280px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-box button {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #ffcb05;
+  color: #1f2937;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #ffd84d;
+  transform: translateY(-2px);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+}
+
+.message-box {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  min-height: 24px;
+  color: #f8fafc;
+}
+
+.hidden {
+  display: none;
+}
+
+.pokemon-section {
+  margin-bottom: 40px;
+}
+
+.pokemon-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.pokemon-image-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1d4ed8, #0f172a);
+  border-radius: 18px;
+  min-height: 320px;
+}
+
+.pokemon-image-box img {
+  width: 100%;
+  max-width: 280px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.45));
+}
+
+.pokemon-info h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  text-transform: capitalize;
+  color: #ffcb05;
+}
+
+.pokemon-info p {
+  margin-bottom: 10px;
+  color: #e2e8f0;
+  font-size: 1rem;
+}
+
+.stats-box {
+  margin-top: 18px;
+}
+
+.stats-box h3 {
+  margin-bottom: 12px;
+  color: #93c5fd;
+}
+
+.stat-row {
+  margin-bottom: 12px;
+}
+
+.stat-row .label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  color: #f8fafc;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+}
+
+.progress {
+  width: 100%;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #ffcb05, #ef4444);
+  border-radius: 999px;
+}
+
+.list-section h2 {
+  margin-bottom: 20px;
+  color: #ffcb05;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+}
+
+.grid-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  transition: 0.3s ease;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.grid-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.grid-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.grid-card h3 {
+  margin: 12px 0 8px;
+  text-transform: capitalize;
+  color: #fff;
+}
+
+.grid-card p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+}
+
+.type-badge {
+  display: inline-block;
+  margin: 4px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #334155;
+  color: #fff;
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+@media (max-width: 900px) {
+  .pokemon-card {
+    grid-template-columns: 1fr;
+  }
+
+  .pokemon-image-box {
+    min-height: 250px;
+  }
+
+  .hero h1 {
+    font-size: 2.3rem;
+  }
+}
+
+@media (max-width: 500px) {
+  .search-box input {
+    width: 100%;
+  }
+
+  .search-box {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
+
+
+/*{
+  "name": "pokedex-app",
+  "version": "1.0.0",
+  "description": "Fun Node.js + HTML + CSS + JavaScript Pokemon app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
+*/
